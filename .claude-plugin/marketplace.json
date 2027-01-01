@@ -1,0 +1,13 @@
+{
+  "name": "carton",
+  "description": "CartON's own marketplace: the one plugin that goes beside a CartON.",
+  "owner": { "name": "sancovp", "url": "https://github.com/sancovp" },
+  "plugins": [
+    {
+      "name": "carton",
+      "source": "./",
+      "description": "Ways of working with a CartON, beside its connector.",
+      "version": "0.1.0"
+    }
+  ]
+}
