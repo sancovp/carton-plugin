@@ -1,7 +1,7 @@
 {
   "name": "carton",
   "description": "Ways of working with a CartON, the person's graph of concepts: observing, finding patterns, testing an idea, keeping decisions, modelling things and taking them up again. It goes beside the CartON connector, whose tools it uses.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": { "name": "sancovp", "url": "https://github.com/sancovp" },
   "keywords": ["carton", "knowledge-graph", "memory", "skills"]
 }

@@ -7,7 +7,7 @@
       "name": "carton",
       "source": "./",
       "description": "Ways of working with a CartON, beside its connector.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }
